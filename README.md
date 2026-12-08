@@ -17,9 +17,13 @@ This project extends an existing traffic simulation. My work focuses on a shared
 
 Separating shared vehicle state from vehicle-specific behavior helped me understand how an interface defines a contract and an abstract class shares implementation. Unit testing provides a way to check individual behaviors.
 
+## Screenshot
+
+![Road Rage simulation running with vehicles and pedestrians](road-rage.svg)
+
 ## Repository status
 
-This repository currently contains project documentation. The Java source files and run instructions are pending upload. The coursework extends a supplied simulation; it is not a simulation built entirely from scratch.
+This repository currently contains project documentation and an actual application screenshot. The Java source files and run instructions are pending upload. The coursework extends a supplied simulation; it is not a simulation built entirely from scratch.
 
 ## Portfolio
 
